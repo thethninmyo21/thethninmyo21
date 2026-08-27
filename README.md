@@ -36,13 +36,6 @@ Highly experienced Mobile Engineer specializing in building high-performance, sc
 
 ---
 
-### 🤝 Let's Connect
-- 💼 **LinkedIn:** [Your LinkedIn Link Here]
-- 📧 **Email:** [Your Email Address Here]
-- 📝 **Portfolio:** [Your Portfolio Website Link Here]
-
----
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thethninmyo21&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
